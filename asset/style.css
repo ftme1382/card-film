@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'RobotoMono';
+    src: url('font/RobotoMono-Regular.ttf');
+}
+
+body {
+    font-family: 'RobotoMono', monospace;
+    background-color: #008be7;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background-color: white;
+    border-radius: 6px;
+    width: 160px;
+    height: 230px;
+}
+
+.card img {
+    width: 160px;
+    height: 155px;
+    padding: 8px;
+    border-radius: 12px;
+}
+
+.info {
+    padding: 6px 8px;
+    position: relative;
+}
+
+.info h3 {
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    letter-spacing: -0.4px;
+    word-spacing: -0.5px;
+}
+
+.info p {
+    font-size: 10px;
+    color: #2b2a2a;
+    letter-spacing: -1.2px;
+    word-spacing: -2px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 3px;
+    height: 13px;
+    position: absolute;
+    top: 8px;
+    right: 14px;
+
+}
+
+.menu span {
+    display: block;
+    width: 3px;
+    height: 3px;
+    background-color: rgb(110, 110, 110);
+    border-radius: 100%;
+}
